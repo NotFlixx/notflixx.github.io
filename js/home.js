@@ -21,7 +21,7 @@
     };
     setTimeout(tick, 2200);
 
-    const box = document.querySelector('.tiles'), tones = ['#ffd21f', '#6a35ff', '#14131a', '#ffffff'];
+    const box = document.querySelector('.tiles'), tones = ['#58a9ff', '#0070dc', '#0b0d0e', '#ffffff'];
     for (let i = 0; i < 9; i++) box.append(document.createElement('i'));
     const tiles = [...box.querySelectorAll('i')];
     setInterval(() => { if (document.hidden) return; const t = tiles[Math.floor(Math.random() * tiles.length)]; if (t.style.opacity > 0) { t.style.opacity = 0; return; } t.style.left = Math.floor(Math.random() * 8) * 12.5 + '%'; t.style.top = Math.floor(Math.random() * 9) * 11.1 + '%'; t.style.setProperty('--t', tones[Math.floor(Math.random() * 4)]); t.style.opacity = .78; }, 260);

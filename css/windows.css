@@ -1,7 +1,7 @@
 /* The desktop-style windows on About and Skills */
 .win{background:var(--card);border:2px solid var(--ink);box-shadow:10px 10px 0 var(--a)}
 .win>header{display:flex;align-items:center;gap:8px;padding:0 14px;min-height:44px;border-bottom:2px solid var(--ink);font:500 14px Mono,monospace}
-.win>header i{width:13px;height:13px;border:2px solid var(--ink)}.win>header i:nth-child(1){background:#ff5a5f}.win>header i:nth-child(2){background:var(--pop)}.win>header i:nth-child(3){background:#35c46a;margin-right:8px}
+.win>header i{width:13px;height:13px;border:2px solid var(--ink)}.win>header i:nth-child(1){background:var(--ink)}.win>header i:nth-child(2){background:var(--pop)}.win>header i:nth-child(3){background:var(--a);margin-right:8px}
 .win .cols{display:grid;grid-template-columns:230px minmax(0,1fr)}
 .tabs{border-right:2px solid var(--ink);padding:14px;display:grid;gap:6px;align-content:start}
 .tabs button{display:flex;align-items:center;gap:10px;min-height:46px;padding:0 12px;border:2px solid transparent;background:none;color:var(--dim);font:500 15px Mono,monospace;text-align:left;cursor:pointer}
