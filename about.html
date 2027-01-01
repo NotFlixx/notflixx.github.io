@@ -4,30 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>About Flix</title>
-<meta name="description" content="Who Flix is and what he uses.">
-<meta name="theme-color" content="#090610">
+<meta name="description" content="Who Flix is.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/windows.css">
+<script src="js/theme.js"></script>
 </head>
 <body>
-<canvas id="smoke" aria-hidden="true"></canvas>
-<header><div class="bar"><a class="logo" href="index.html" aria-label="Flixx home"><span>Flixx</span><i></i></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="projects.html">Projects</a><a href="videos.html">Videos</a><a href="contact.html">Contact</a></nav></div><div class="tints" role="group" aria-label="Site colour"><button type="button" data-t="violet" style="--c:#a06bff" aria-label="Violet theme" aria-pressed="false"></button><button type="button" data-t="red" style="--c:#ff5a5f" aria-label="Red theme" aria-pressed="false"></button><button type="button" data-t="blue" style="--c:#4aa8ff" aria-label="Blue theme" aria-pressed="false"></button><button type="button" data-t="gold" style="--c:#ffb938" aria-label="Gold theme" aria-pressed="false"></button></div></header>
+<canvas id="grid" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap"><a class="logo" href="index.html" aria-label="Flixx home">Flixx<i></i></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="projects.html">Projects</a><a href="videos.html">Videos</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></nav><button id="theme" type="button" aria-label="Dark mode"></button><button id="menu" type="button" aria-expanded="false">Menu</button></div></div>
 <main>
-<section class="s first wrap"><div class="bio"><h1>About me</h1>
-<p class="lead">Hi, I’m a student based in the UK, currently studying A-levels, with an interest in Computer Science, Economics and Mathematics.</p>
-<p>I’m passionate about technology, programming and digital creativity. I enjoy exploring new ideas, developing projects, and learning how technology can be used to solve problems and create meaningful experiences.</p>
-<p>Outside of my studies, I’m interested in game development, AI and building digital projects. I’m always looking to expand my knowledge, develop new skills, and turn creative ideas into reality.</p>
-<p class="sign">Always learning. Always building.</p></div></section>
-<div class="run" aria-hidden="true"><span>FLIX FLIX FLIX FLIX FLIX FLIX</span></div>
-<section class="s wrap" style="padding-top:30px"><div class="grid g3">
-<article class="card plain"><div class="in"><h3>Games</h3><p>Roblox developer and Minecraft developer.</p><ul class="pills"><li class="pill">Roblox</li><li class="pill">Minecraft</li></ul></div></article>
-<article class="card plain"><div class="in"><h3>Communities</h3><p>Owned a Minecraft server. Staff on an ER:LC server on Roblox.</p><ul class="pills"><li class="pill">Owner</li><li class="pill">Staff</li></ul></div></article>
-<article class="card plain"><div class="in"><h3>Skills</h3><p>What I build websites with.</p><ul class="pills"><li class="pill">JavaScript</li><li class="pill">CSS</li><li class="pill">React</li><li class="pill">AI tools</li></ul></div></article>
-</div><div class="row" style="margin-top:28px"><a class="btn" href="projects.html">See my projects</a></div></section>
+<section class="sec first wrap"><div class="head"><h1>About me</h1></div>
+<div class="win"><header><i></i><i></i><i></i>about_me / <span class="file">bio.md</span></header><div class="cols">
+<div class="tabs" role="tablist" aria-label="About me files">
+<button role="tab" id="t1" aria-controls="p1" aria-selected="true" data-file="bio.md">bio.md</button>
+<button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1" data-file="studies.md">studies.md</button>
+<button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1" data-file="interests.md">interests.md</button>
+<button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1" data-file="motto.txt">motto.txt</button></div>
+<div>
+<div class="pane on" id="p1" role="tabpanel" aria-labelledby="t1"><h2>Hi, I’m Flix</h2><p class="big">I’m passionate about technology, programming and digital creativity.</p><p>I enjoy exploring new ideas, developing projects, and learning how technology can be used to solve problems and create meaningful experiences.</p><dl><div><dt>Based in</dt><dd>The UK</dd></div><div><dt>Role</dt><dd>Student, developer and animator</dd></div><div><dt>Open to</dt><dd>Web projects, UI work and collabs</dd></div></dl></div>
+<div class="pane" id="p2" role="tabpanel" aria-labelledby="t2" hidden><h2>Studies</h2><p class="big">I’m a student in the UK, currently studying A-levels.</p><p>I have an interest in Computer Science, Economics and Mathematics.</p></div>
+<div class="pane" id="p3" role="tabpanel" aria-labelledby="t3" hidden><h2>Interests</h2><p class="big">Outside of my studies, I’m interested in game development, AI and building digital projects.</p><p>I’m always looking to expand my knowledge, develop new skills, and turn creative ideas into reality.</p></div>
+<div class="pane" id="p4" role="tabpanel" aria-labelledby="t4" hidden><p class="motto">Always learning.<br><b>Always building.</b></p></div>
+</div></div></div>
+<div class="row" style="margin-top:44px"><a class="btn" href="projects.html">See my projects</a><a class="btn o" href="skills.html">See my skills</a></div></section>
 </main>
-<footer><div class="wrap"><span>© 2027 Flixx</span><a href="contact.html">notflixx538@gmail.com</a></div></footer>
-<script src="site.js"></script>
+<footer><div class="wrap"><div><h2>Let’s build something</h2><p>Open to web projects, UI work and collabs.</p><a class="more" href="contact.html">Get in touch</a></div>
+<div><b>Pages</b><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="videos.html">Videos</a></li><li><a href="skills.html">Skills</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><b>Channels</b><ul><li><a href="https://www.youtube.com/@midlyodd">Mildly Odd</a></li><li><a href="https://www.tiktok.com/@clumsypip">ClumsyPip</a></li><li><a href="https://www.tiktok.com/@ringfall.fm">Ring Fall</a></li><li><a href="https://www.tiktok.com/@mapsgonewild">Maps Gone Wild</a></li></ul></div>
+<small>© 2027 Flixx</small></div></footer>
+<script src="js/grid.js"></script>
+<script src="js/windows.js"></script>
 </body>
 </html>

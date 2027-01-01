@@ -4,43 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Flixx</title>
-<meta name="description" content="Flix builds games and websites and runs animated channels.">
-<meta name="theme-color" content="#090610">
+<meta name="description" content="Flix builds websites, makes games and animates stories.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="icon.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+<script src="js/theme.js"></script>
 </head>
 <body>
-<canvas id="smoke" aria-hidden="true"></canvas>
-<header><div class="bar"><a class="logo" href="index.html" aria-label="Flixx home"><span>Flixx</span><i></i></a><nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="videos.html">Videos</a><a href="contact.html">Contact</a></nav></div><div class="tints" role="group" aria-label="Site colour"><button type="button" data-t="violet" style="--c:#a06bff" aria-label="Violet theme" aria-pressed="false"></button><button type="button" data-t="red" style="--c:#ff5a5f" aria-label="Red theme" aria-pressed="false"></button><button type="button" data-t="blue" style="--c:#4aa8ff" aria-label="Blue theme" aria-pressed="false"></button><button type="button" data-t="gold" style="--c:#ffb938" aria-label="Gold theme" aria-pressed="false"></button></div></header>
+<canvas id="grid" aria-hidden="true"></canvas>
+<div class="bar"><div class="wrap"><a class="logo" href="index.html" aria-label="Flixx home">Flixx<i></i></a><nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="videos.html">Videos</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></nav><button id="theme" type="button" aria-label="Dark mode"></button><button id="menu" type="button" aria-expanded="false">Menu</button></div></div>
 <main>
-<div class="wrap hero">
-<div><h1>Hi, I’m <b>Flix</b></h1>
-<p>I build games and websites, and I run animated channels on YouTube and TikTok.</p>
-<div class="row"><a class="btn" href="projects.html">See my work</a><a class="btn o" href="contact.html">Contact me</a></div>
-<small>Grab the pass and throw it. Tap it to flip it.</small></div>
-<div id="rig"><svg id="strap" aria-hidden="true" fill="none" stroke-linecap="round"><path stroke="var(--a2)" stroke-width="15"/><path stroke="var(--a)" stroke-width="15"/></svg>
-<div id="pass" role="button" tabindex="0" aria-label="Flix’s pass. Press to flip."><div class="turn">
-<div class="face"><img src="img/pass.jpg" alt="Angry round-headed cartoon character in a red hoodie, from Mildly Odd" draggable="false"><div class="tear"></div><h2>Flix</h2><p>Developer and animator</p><div class="code"></div></div>
-<div class="face rear"><h2>Access</h2><ul><li>Roblox developer</li><li>Minecraft developer</li><li>Minecraft server owner</li><li>ER:LC server staff</li><li>Vibe coder</li></ul></div>
-</div></div></div>
+<div class="wrap hero"><div class="left">
+<h1 class="sr">Flix</h1><p class="hi" style="color:var(--ink)">Hi, I’m</p>
+<div class="letters" aria-hidden="true"><span class="sel">F</span><span class="sel">L</span><span class="sel">I</span><span class="sel">X</span></div>
+<p class="type" style="color:var(--ink)">I <b>build websites</b><i></i></p>
+<p>Student, developer and animator from the UK. Drag the letters about if you like.</p>
+<div class="row"><a class="btn" href="projects.html">View projects</a><a class="btn o" href="contact.html">Contact me</a></div>
+<ul class="stats"><li class="sel"><b>4</b>channels running</li><li class="sel"><b>2</b>game platforms</li><li class="sel"><b>1</b>secret project</li></ul>
 </div>
-<div class="run" aria-hidden="true"><span>WORK WORK WORK WORK WORK WORK</span></div>
-<section class="s wrap" style="padding-top:30px">
-<div class="ttl"><h2>What I’m making</h2><a class="more" href="projects.html">All projects</a></div>
-<div class="grid">
-<a class="card" href="videos.html"><div class="pic"><img src="img/odd-shadow.jpg" alt="Mildly Odd thumbnail"></div><div class="in"><em>YouTube series</em><h3>Mildly Odd</h3><p>Animated stories about one impossible rule, and everything that goes wrong because of it.</p></div></a>
-<a class="card" href="projects.html"><div class="pic secret"><svg class="build" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g style="--d:0.00s"><path class="t" d="M320 174.0l44 22-44 22-44-22z"/><path class="l" d="M276 196.0l44 22v50l-44-22z"/><path class="r" d="M364 196.0l-44 22v50l44-22z"/></g><g style="--d:0.13s"><path class="t" d="M364 196.0l44 22-44 22-44-22z"/><path class="l" d="M320 218.0l44 22v50l-44-22z"/><path class="r" d="M408 218.0l-44 22v50l44-22z"/></g><g style="--d:0.26s"><path class="t" d="M408 218.0l44 22-44 22-44-22z"/><path class="l" d="M364 240.0l44 22v50l-44-22z"/><path class="r" d="M452 240.0l-44 22v50l44-22z"/></g><g style="--d:0.39s"><path class="t" d="M452 240.0l44 22-44 22-44-22z"/><path class="l" d="M408 262.0l44 22v50l-44-22z"/><path class="r" d="M496 262.0l-44 22v50l44-22z"/></g><g style="--d:0.52s"><path class="t" d="M276 196.0l44 22-44 22-44-22z"/><path class="l" d="M232 218.0l44 22v50l-44-22z"/><path class="r" d="M320 218.0l-44 22v50l44-22z"/></g><g style="--d:0.65s"><path class="t" d="M320 218.0l44 22-44 22-44-22z"/><path class="l" d="M276 240.0l44 22v50l-44-22z"/><path class="r" d="M364 240.0l-44 22v50l44-22z"/></g><g style="--d:0.78s"><path class="t" d="M364 240.0l44 22-44 22-44-22z"/><path class="l" d="M320 262.0l44 22v50l-44-22z"/><path class="r" d="M408 262.0l-44 22v50l44-22z"/></g><g style="--d:0.91s"><path class="t" d="M232 218.0l44 22-44 22-44-22z"/><path class="l" d="M188 240.0l44 22v50l-44-22z"/><path class="r" d="M276 240.0l-44 22v50l44-22z"/></g><g style="--d:1.04s"><path class="t" d="M276 240.0l44 22-44 22-44-22z"/><path class="l" d="M232 262.0l44 22v50l-44-22z"/><path class="r" d="M320 262.0l-44 22v50l44-22z"/></g><g style="--d:1.17s"><path class="t" d="M188 240.0l44 22-44 22-44-22z"/><path class="l" d="M144 262.0l44 22v50l-44-22z"/><path class="r" d="M232 262.0l-44 22v50l44-22z"/></g><g style="--d:1.30s"><path class="t" d="M320 124.0l44 22-44 22-44-22z"/><path class="l" d="M276 146.0l44 22v50l-44-22z"/><path class="r" d="M364 146.0l-44 22v50l44-22z"/></g><g style="--d:1.43s"><path class="t" d="M364 146.0l44 22-44 22-44-22z"/><path class="l" d="M320 168.0l44 22v50l-44-22z"/><path class="r" d="M408 168.0l-44 22v50l44-22z"/></g><g style="--d:1.56s"><path class="t" d="M276 146.0l44 22-44 22-44-22z"/><path class="l" d="M232 168.0l44 22v50l-44-22z"/><path class="r" d="M320 168.0l-44 22v50l44-22z"/></g><g style="--d:1.69s"><path class="t" d="M320 168.0l44 22-44 22-44-22z"/><path class="l" d="M276 190.0l44 22v50l-44-22z"/><path class="r" d="M364 190.0l-44 22v50l44-22z"/></g><g style="--d:1.82s"><path class="t" d="M320 74.0l44 22-44 22-44-22z"/><path class="l" d="M276 96.0l44 22v50l-44-22z"/><path class="r" d="M364 96.0l-44 22v50l44-22z"/></g></svg><b>Top secret</b></div><div class="in"><em>Roblox game</em><h3>To be announced</h3><p>I’m working on something new. I can’t say what it is yet.</p></div></a>
+<div class="photo br"><div class="tiles"><img src="img/pass.jpg" alt="Angry round-headed cartoon character in a red hoodie, from Mildly Odd"></div><nav aria-label="Find me"><a href="contact.html">Email</a><a href="https://www.youtube.com/@midlyodd">YouTube</a><a href="https://www.tiktok.com/@clumsypip">TikTok</a></nav></div>
 </div>
-<div class="grid g4" style="margin-top:16px">
-<a class="card plain" href="about.html"><div class="in"><h3>About</h3><p>Who I am and what I use</p></div></a>
-<a class="card plain" href="projects.html"><div class="in"><h3>Projects</h3><p>Series, sites, games and servers</p></div></a>
-<a class="card plain" href="videos.html"><div class="in"><h3>Videos</h3><p>Episodes and channels</p></div></a>
-<a class="card plain" href="contact.html"><div class="in"><h3>Contact</h3><p>Work with me</p></div></a>
+<section class="sec wrap"><div class="head"><h2>Selected projects</h2><a class="more" href="projects.html">View all</a></div>
+<div class="cards two">
+<a class="card br" href="projects.html"><div class="pic"><img src="img/odd-shadow.jpg" alt="Mildly Odd thumbnail"></div><div class="in"><em>YouTube series</em><h3>Mildly Odd</h3><p>Animated stories about one impossible rule, and everything that goes wrong because of it.</p></div></a>
+<a class="card br" href="projects.html"><div class="pic secret"><svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g style="--d:0.00s"><path class="t" d="M320 174.0l44 22-44 22-44-22z"/><path class="l" d="M276 196.0l44 22v50l-44-22z"/><path class="r" d="M364 196.0l-44 22v50l44-22z"/></g><g style="--d:0.13s"><path class="t" d="M364 196.0l44 22-44 22-44-22z"/><path class="l" d="M320 218.0l44 22v50l-44-22z"/><path class="r" d="M408 218.0l-44 22v50l44-22z"/></g><g style="--d:0.26s"><path class="t" d="M408 218.0l44 22-44 22-44-22z"/><path class="l" d="M364 240.0l44 22v50l-44-22z"/><path class="r" d="M452 240.0l-44 22v50l44-22z"/></g><g style="--d:0.39s"><path class="t" d="M452 240.0l44 22-44 22-44-22z"/><path class="l" d="M408 262.0l44 22v50l-44-22z"/><path class="r" d="M496 262.0l-44 22v50l44-22z"/></g><g style="--d:0.52s"><path class="t" d="M276 196.0l44 22-44 22-44-22z"/><path class="l" d="M232 218.0l44 22v50l-44-22z"/><path class="r" d="M320 218.0l-44 22v50l44-22z"/></g><g style="--d:0.65s"><path class="t" d="M320 218.0l44 22-44 22-44-22z"/><path class="l" d="M276 240.0l44 22v50l-44-22z"/><path class="r" d="M364 240.0l-44 22v50l44-22z"/></g><g style="--d:0.78s"><path class="t" d="M364 240.0l44 22-44 22-44-22z"/><path class="l" d="M320 262.0l44 22v50l-44-22z"/><path class="r" d="M408 262.0l-44 22v50l44-22z"/></g><g style="--d:0.91s"><path class="t" d="M232 218.0l44 22-44 22-44-22z"/><path class="l" d="M188 240.0l44 22v50l-44-22z"/><path class="r" d="M276 240.0l-44 22v50l44-22z"/></g><g style="--d:1.04s"><path class="t" d="M276 240.0l44 22-44 22-44-22z"/><path class="l" d="M232 262.0l44 22v50l-44-22z"/><path class="r" d="M320 262.0l-44 22v50l44-22z"/></g><g style="--d:1.17s"><path class="t" d="M188 240.0l44 22-44 22-44-22z"/><path class="l" d="M144 262.0l44 22v50l-44-22z"/><path class="r" d="M232 262.0l-44 22v50l44-22z"/></g><g style="--d:1.30s"><path class="t" d="M320 124.0l44 22-44 22-44-22z"/><path class="l" d="M276 146.0l44 22v50l-44-22z"/><path class="r" d="M364 146.0l-44 22v50l44-22z"/></g><g style="--d:1.43s"><path class="t" d="M364 146.0l44 22-44 22-44-22z"/><path class="l" d="M320 168.0l44 22v50l-44-22z"/><path class="r" d="M408 168.0l-44 22v50l44-22z"/></g><g style="--d:1.56s"><path class="t" d="M276 146.0l44 22-44 22-44-22z"/><path class="l" d="M232 168.0l44 22v50l-44-22z"/><path class="r" d="M320 168.0l-44 22v50l44-22z"/></g><g style="--d:1.69s"><path class="t" d="M320 168.0l44 22-44 22-44-22z"/><path class="l" d="M276 190.0l44 22v50l-44-22z"/><path class="r" d="M364 190.0l-44 22v50l44-22z"/></g><g style="--d:1.82s"><path class="t" d="M320 74.0l44 22-44 22-44-22z"/><path class="l" d="M276 96.0l44 22v50l-44-22z"/><path class="r" d="M364 96.0l-44 22v50l44-22z"/></g></svg><b>Top secret</b></div><div class="in"><em>Roblox game</em><h3>To be announced</h3><p>I’m working on something new. I can’t say what it is yet.</p></div></a>
+</div></section>
+<section class="sec wrap" style="padding-top:0"><div class="head"><h2>What I do</h2></div>
+<div class="slabs">
+<article class="slab br"><h3>Websites</h3><p>Fast pages with a bit of personality, built with JavaScript, CSS and React. They work on phones first.</p><a href="contact.html">Ask me about one</a></article>
+<article class="slab br"><h3>UI work</h3><p>Menus, layouts and animation that are easy to use.</p><a href="skills.html">See my skills</a></article>
+<article class="slab br"><h3>Games</h3><p>Development for Roblox and Minecraft.</p><a href="projects.html#games">See the games</a></article>
+<article class="slab br"><h3>Animated video</h3><p>Original stories, from the first idea to the finished upload, made with AI tools.</p><a href="videos.html">Watch some</a></article>
 </div></section>
 </main>
-<footer><div class="wrap"><span>© 2027 Flixx</span><a href="contact.html">notflixx538@gmail.com</a></div></footer>
-<script src="site.js"></script>
+<footer><div class="wrap"><div><h2>Let’s build something</h2><p>Open to web projects, UI work and collabs.</p><a class="more" href="contact.html">Get in touch</a></div>
+<div><b>Pages</b><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html">Projects</a></li><li><a href="videos.html">Videos</a></li><li><a href="skills.html">Skills</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><b>Channels</b><ul><li><a href="https://www.youtube.com/@midlyodd">Mildly Odd</a></li><li><a href="https://www.tiktok.com/@clumsypip">ClumsyPip</a></li><li><a href="https://www.tiktok.com/@ringfall.fm">Ring Fall</a></li><li><a href="https://www.tiktok.com/@mapsgonewild">Maps Gone Wild</a></li></ul></div>
+<small>© 2027 Flixx</small></div></footer>
+<script src="js/grid.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>
