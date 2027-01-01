@@ -1,91 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>Contact - NotFlixx</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact Flix</title>
+<meta name="description" content="Email Flix.">
+<meta name="theme-color" content="#090610">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Floating bubbles -->
-  <div class="bubbles">
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-  </div>
-
-<header>
-  <a href="index.html" class="logo">NotFlixx</a>
-  <nav>
-    <a href="about.html">About</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
-
-<div class="page">
-  <h1>Contact Me</h1>
-  <p>Let’s build something great together.</p>
-
-  <div class="contact-grid">
-    <div class="contact-card">
-      <h2>Send a Message</h2>
-      <p class="contact-sub">
-        Fill this out to send a message straight into the inbox.
-      </p>
-
-      <form class="contact-form">
-        <div class="field">
-          <label for="name">Your Name</label>
-          <input id="name" name="name" type="text" placeholder="Jane Doe" required>
-        </div>
-
-        <div class="field">
-          <label for="email">Your Email</label>
-          <input id="email" name="email" type="email" placeholder="you@example.com" required>
-        </div>
-
-        <div class="field">
-          <label for="subject">Subject</label>
-          <input id="subject" name="subject" type="text" placeholder="Let’s work together" required>
-        </div>
-
-        <div class="field">
-          <label for="message">Your Message</label>
-          <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
-        </div>
-
-        <button type="submit" class="btn full-width">Send Message</button>
-      </form>
-    </div>
-
-    <div class="contact-side">
-      <h2>Other Ways to Reach Me</h2>
-      <p class="contact-sub">
-        Prefer to reach out directly? Use the email below.
-      </p>
-
-      <div class="contact-highlight">
-        <span>Email</span>
-        <a href="mailto:notflixx538@gmail.com">notflixx538@gmail.com</a>
-      </div>
-
-      <div class="contact-meta">
-        <p><strong>Response time:</strong> usually within 24 hours</p>
-        <p><strong>Available for:</strong> web projects, UI work, and collabs</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<footer>
-  © 2026 <a href="admin.html" style="color: inherit; text-decoration: none;">NotFlixx</a>
-</footer>
-
-<script src="contact.js"></script>
+<canvas id="smoke" aria-hidden="true"></canvas>
+<header><div class="bar"><a class="logo" href="index.html" aria-label="Flixx home"><span>Flixx</span><i></i></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="videos.html">Videos</a><a href="contact.html" aria-current="page">Contact</a></nav></div><div class="tints" role="group" aria-label="Site colour"><button type="button" data-t="violet" style="--c:#a06bff" aria-label="Violet theme" aria-pressed="false"></button><button type="button" data-t="red" style="--c:#ff5a5f" aria-label="Red theme" aria-pressed="false"></button><button type="button" data-t="blue" style="--c:#4aa8ff" aria-label="Blue theme" aria-pressed="false"></button><button type="button" data-t="gold" style="--c:#ffb938" aria-label="Gold theme" aria-pressed="false"></button></div></header>
+<main>
+<section class="s first wrap"><div class="bio"><h1>Contact</h1><p>I’m up for web projects, UI work and collabs.</p></div>
+<p style="margin:34px 0 22px"><a class="mail" href="mailto:notflixx538@gmail.com">notflixx538@gmail.com</a></p>
+<button class="btn" id="copy" type="button">Copy address</button></section>
+<div class="run" aria-hidden="true"><span>HELLO HELLO HELLO HELLO HELLO HELLO</span></div>
+<section class="s wrap" style="padding-top:30px"><div class="ttl"><h2>Or find me here</h2></div><div class="grid">
+<a class="card ch" href="https://www.youtube.com/@midlyodd"><img src="img/av-odd.jpg" alt=""><div><h3>Mildly Odd</h3><p>Impossible stories, told calmly. YouTube</p></div></a>
+<a class="card ch" href="https://www.tiktok.com/@clumsypip"><img src="img/av-pip.jpg" alt=""><div><h3>ClumsyPip</h3><p>@clumsypip on TikTok</p></div></a>
+<a class="card ch" href="https://www.tiktok.com/@ringfall.fm"><img src="img/av-ring.jpg" alt=""><div><h3>Ring Fall</h3><p>@ringfall.fm on TikTok</p></div></a>
+<a class="card ch" href="https://www.tiktok.com/@mapsgonewild"><img src="img/av-maps.jpg" alt=""><div><h3>Maps Gone Wild</h3><p>@mapsgonewild on TikTok</p></div></a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2027 Flixx</span><a href="contact.html">notflixx538@gmail.com</a></div></footer>
+<script src="site.js"></script>
 </body>
 </html>
-

@@ -1,65 +1,33 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>About - NotFlixx</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Flix</title>
+<meta name="description" content="Who Flix is and what he uses.">
+<meta name="theme-color" content="#090610">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Floating bubbles -->
-  <div class="bubbles">
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-    <div class="bubble"></div>
-  </div>
-
-<header>
-  <a href="index.html" class="logo">NotFlixx</a>
-  <nav>
-    <a href="about.html">About</a>
-    <a href="projects.html">Projects</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
-
-<div class="page">
-  <div class="about-hero">
-    <div class="avatar">NF</div>
-    <div class="about-intro">
-      <h1>About Me</h1>
-      <p class="lead">Hey! I'm Flix. I'm a year 11 student with a deep passion and enjoyment for technology and coding. Ever since I was young, I was obsessed with computers and tech like programming and web development.
-
-My skills in technology is always expanding since i've started when I first learned to code simple programs.</p>
-      <div class="cta-row">
-        <a class="btn discord-btn" href="javascript:void(0)">💬 My Discord: ykflixx</a>
-        <a class="btn" href="contact.html">Contact</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="about-grid">
-    <section class="skills">
-      <h2>Skills</h2>
-      <div class="skills-list"></div>
-    </section>
-
-    <section class="stats">
-      <div class="stat"><div class="stat-number" data-target="2">0</div><div class="stat-label">Projects</div></div>
-      <div class="stat"><div class="stat-number" data-target="1">0</div><div class="stat-label">Clients</div></div>
-      <div class="stat"><div class="stat-number" data-target="3">0</div><div class="stat-label">Years</div></div>
-    </section>
-  </div>
-</div>
-
-<footer>
-  © 2026 <a href="admin.html" style="color: inherit; text-decoration: none;">NotFlixx</a>
-</footer>
-
+<canvas id="smoke" aria-hidden="true"></canvas>
+<header><div class="bar"><a class="logo" href="index.html" aria-label="Flixx home"><span>Flixx</span><i></i></a><nav aria-label="Main"><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="projects.html">Projects</a><a href="videos.html">Videos</a><a href="contact.html">Contact</a></nav></div><div class="tints" role="group" aria-label="Site colour"><button type="button" data-t="violet" style="--c:#a06bff" aria-label="Violet theme" aria-pressed="false"></button><button type="button" data-t="red" style="--c:#ff5a5f" aria-label="Red theme" aria-pressed="false"></button><button type="button" data-t="blue" style="--c:#4aa8ff" aria-label="Blue theme" aria-pressed="false"></button><button type="button" data-t="gold" style="--c:#ffb938" aria-label="Gold theme" aria-pressed="false"></button></div></header>
+<main>
+<section class="s first wrap"><div class="bio"><h1>About me</h1>
+<p class="lead">Hi, I’m a student based in the UK, currently studying A-levels, with an interest in Computer Science, Economics and Mathematics.</p>
+<p>I’m passionate about technology, programming and digital creativity. I enjoy exploring new ideas, developing projects, and learning how technology can be used to solve problems and create meaningful experiences.</p>
+<p>Outside of my studies, I’m interested in game development, AI and building digital projects. I’m always looking to expand my knowledge, develop new skills, and turn creative ideas into reality.</p>
+<p class="sign">Always learning. Always building.</p></div></section>
+<div class="run" aria-hidden="true"><span>FLIX FLIX FLIX FLIX FLIX FLIX</span></div>
+<section class="s wrap" style="padding-top:30px"><div class="grid g3">
+<article class="card plain"><div class="in"><h3>Games</h3><p>Roblox developer and Minecraft developer.</p><ul class="pills"><li class="pill">Roblox</li><li class="pill">Minecraft</li></ul></div></article>
+<article class="card plain"><div class="in"><h3>Communities</h3><p>Owned a Minecraft server. Staff on an ER:LC server on Roblox.</p><ul class="pills"><li class="pill">Owner</li><li class="pill">Staff</li></ul></div></article>
+<article class="card plain"><div class="in"><h3>Skills</h3><p>What I build websites with.</p><ul class="pills"><li class="pill">JavaScript</li><li class="pill">CSS</li><li class="pill">React</li><li class="pill">AI tools</li></ul></div></article>
+</div><div class="row" style="margin-top:28px"><a class="btn" href="projects.html">See my projects</a></div></section>
+</main>
+<footer><div class="wrap"><span>© 2027 Flixx</span><a href="contact.html">notflixx538@gmail.com</a></div></footer>
 <script src="site.js"></script>
 </body>
 </html>
-
